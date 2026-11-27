@@ -9,3 +9,7 @@ Welcome to the habit-tracker-srs wiki!
 ## Лабораторная работа 3
 
 [Процесс разработки](Процесс-разработки) · [Релиз v1.0.0](https://github.com/Wijerty/habit-tracker-srs/releases/tag/v1.0.0)
+
+## Лабораторная работа 4
+
+[Проектирование и нормализация базы данных](https://github.com/Wijerty/habit-tracker-srs/wiki/normalization)
