@@ -13,3 +13,7 @@ Welcome to the habit-tracker-srs wiki!
 ## Лабораторная работа 4
 
 [Проектирование и нормализация базы данных](https://github.com/Wijerty/habit-tracker-srs/wiki/normalization)
+
+## Лабораторная работа 5
+
+[Моделирование поведения и UML-диаграммы](https://github.com/Wijerty/habit-tracker-srs/wiki/behavior-modeling)
